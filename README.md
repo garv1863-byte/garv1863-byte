@@ -1,37 +1,59 @@
 Hi, I'm Garv 👋
 
-I'm a CSE (AI & Data Science) student with strong interest in IoT, Robotics, AI, and Embedded Systems.
+👨‍💻 About Me
 
-🚀 My Focus Areas
-- AI & Data Science
-- IoT Projects
-- Robotics
-- Arduino & ESP32
-- Computer Vision
-- Embedded Systems
-- Python Development
+🎓 CSE (AI & Data Science) Student
 
-🛠️ Skills I'm Learning
+🤖 Passionate about AI, Robotics, IoT, Embedded Systems, and Computer Vision.
+
+🚀 I'm building real-world projects and preparing for hackathons to become an AI Robotics Engineer.
+
+
+🔭 Currently Working On
+
+- AI Robotics Roadmap
+- Python for AI & Robotics
+- Arduino & ESP32 Projects
+- Git & GitHub
+
+
+💻 Tech Stack
+
+Programming
 - Python
 - C/C++
+
+Robotics
 - Arduino
 - ESP32
-- Git & GitHub
+
+AI
 - OpenCV
 - Machine Learning
-- Web Development
-- ROS 2
 
-📌 Current Goal
-To become an AI Robotics Engineer by building real-world projects, participating in hackathons, and improving my GitHub portfolio.
+Tools
+- Git
+- GitHub
 
-📂 My Project Categories
+
+ 🎯 2026 Goals
+
+- Build 20+ Projects
+- Master Python
+- Learn ROS 2
+- Participate in 5+ Hackathons
+- Contribute to Open Source
+
+
+📂 Project Categories
+
 - IoT Projects
 - Robotics Projects
 - AI/ML Projects
 - Computer Vision Projects
-- Web Development Projects
 
-## 📫 Connect With Me
+
+ 📫 Connect With Me
+
 LinkedIn: www.linkedin.com/in/garv-915543388
 Portfolio: Coming Soon
